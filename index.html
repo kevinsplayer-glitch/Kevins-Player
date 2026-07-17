@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kevin's Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+< class="player">
+    <h1>🎵</h1>
+    <h2>Kevin's Player</h2>
+<img id="cover" src="cover.png" alt="Kevin's Player">
+  
+  <p id="nombre">Ninguna canción seleccionada</p>
+
+    <input type="file" id="selector" accept="audio/*"><br><br>
+
+    <audio id="audio"></audio>
+  <input type="range" id="progreso" value="0" min="0" max="100">
+
+    <button onclick="playPause()">▶️</button>
+<div class="controles">
+    <button>⏮️</button>
+    <button onclick="playPause()">▶️</button>
+    <button>⏭️</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
